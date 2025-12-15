@@ -1,0 +1,4 @@
+#Mon Dec 15 21:17:24 ICT 2025
+base.0=C\:\\Users\\risa\\OneDrive\\Documents\\@Project\\@LumbungTeknik\\WebViewLumbungTeknik\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

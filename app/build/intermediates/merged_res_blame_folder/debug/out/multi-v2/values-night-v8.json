@@ -1,0 +1,72 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.genbox.webviewlumbungteknik.app-mergeDebugResources-30:/values-night-v8/values-night-v8.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\risa\\.gradle\\caches\\9.0-milestone-1\\transforms\\a28a8d05eef3b1ee5081d01fb022353f\\transformed\\core-splashscreen-1.0.1\\res\\values-night-v8\\values-night-v8.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "85",
+                        "endOffsets": "136"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\risa\\.gradle\\caches\\9.0-milestone-1\\transforms\\bf44a40960e534c3674e68879ea5b2e4\\transformed\\appcompat-1.7.0\\res\\values-night-v8\\values-night-v8.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,125,209,293,389,491,593,687",
+                        "endColumns": "69,83,83,95,101,101,93,88",
+                        "endOffsets": "120,204,288,384,486,588,682,771"
+                    },
+                    "to": {
+                        "startLines": "3,4,5,6,7,8,9,47",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "141,211,295,379,475,577,679,4355",
+                        "endColumns": "69,83,83,95,101,101,93,88",
+                        "endOffsets": "206,290,374,470,572,674,768,4439"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\risa\\OneDrive\\Documents\\@Project\\@LumbungTeknik\\WebViewLumbungTeknik\\app\\src\\main\\res\\values-night\\themes.xml",
+                    "from": {
+                        "startLines": "1,7",
+                        "startColumns": "4,4",
+                        "startOffsets": "63,349",
+                        "endLines": "5,12",
+                        "endColumns": "12,12",
+                        "endOffsets": "343,753"
+                    },
+                    "to": {
+                        "startLines": "10,15",
+                        "startColumns": "4,4",
+                        "startOffsets": "773,1058",
+                        "endLines": "14,20",
+                        "endColumns": "12,12",
+                        "endOffsets": "1053,1462"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\risa\\.gradle\\caches\\9.0-milestone-1\\transforms\\654f07af831f6581f006b65dbdce5de0\\transformed\\material-1.12.0\\res\\values-night-v8\\values-night-v8.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,130,241,330,431,538,645,744,851,954,1081,1169,1293,1395,1497,1613,1715,1829,1957,2073,2195,2331,2451,2585,2705,2817,2943,3060,3184,3314,3436,3574,3708,3824",
+                        "endColumns": "74,110,88,100,106,106,98,106,102,126,87,123,101,101,115,101,113,127,115,121,135,119,133,119,111,125,116,123,129,121,137,133,115,119",
+                        "endOffsets": "125,236,325,426,533,640,739,846,949,1076,1164,1288,1390,1492,1608,1710,1824,1952,2068,2190,2326,2446,2580,2700,2812,2938,3055,3179,3309,3431,3569,3703,3819,3939"
+                    },
+                    "to": {
+                        "startLines": "21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,48,49,50,51,52,53,54,55",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "1467,1542,1653,1742,1843,1950,2057,2156,2263,2366,2493,2581,2705,2807,2909,3025,3127,3241,3369,3485,3607,3743,3863,3997,4117,4229,4444,4561,4685,4815,4937,5075,5209,5325",
+                        "endColumns": "74,110,88,100,106,106,98,106,102,126,87,123,101,101,115,101,113,127,115,121,135,119,133,119,111,125,116,123,129,121,137,133,115,119",
+                        "endOffsets": "1537,1648,1737,1838,1945,2052,2151,2258,2361,2488,2576,2700,2802,2904,3020,3122,3236,3364,3480,3602,3738,3858,3992,4112,4224,4350,4556,4680,4810,4932,5070,5204,5320,5440"
+                    }
+                }
+            ]
+        }
+    ]
+}

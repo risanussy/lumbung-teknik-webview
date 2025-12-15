@@ -1,0 +1,4 @@
+com.genbox.webviewlumbungteknik.test.app-androidTest-0 C:\Users\risa\OneDrive\Documents\@Project\@LumbungTeknik\WebViewLumbungTeknik\app\build\generated\res\resValues\androidTest\debug
+com.genbox.webviewlumbungteknik.test.app-mergeDebugAndroidTestResources-1 C:\Users\risa\OneDrive\Documents\@Project\@LumbungTeknik\WebViewLumbungTeknik\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.genbox.webviewlumbungteknik.test.app-mergeDebugAndroidTestResources-2 C:\Users\risa\OneDrive\Documents\@Project\@LumbungTeknik\WebViewLumbungTeknik\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.genbox.webviewlumbungteknik.test.app-merged_res-3 C:\Users\risa\OneDrive\Documents\@Project\@LumbungTeknik\WebViewLumbungTeknik\app\build\intermediates\merged_res\debugAndroidTest

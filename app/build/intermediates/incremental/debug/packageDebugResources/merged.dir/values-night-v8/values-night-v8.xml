@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LumbungWebView" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/lt_green</item>
+        <item name="colorPrimaryVariant">@color/lt_green</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+    <style name="Theme.LumbungWebView.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/lt_dark</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_foreground</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/lt_dark</item>
+        <item name="postSplashScreenTheme">@style/Theme.LumbungWebView</item>
+    </style>
+</resources>
